@@ -1,0 +1,10 @@
+{
+  "modid": "ClawMultiMod",
+  "name": "爪击多次升级 - 多角色爪击变体",
+  "author_list": ["bwwq"],
+  "description": "允许爪击多次升级，四个角色各拥有独特的爪击变体：鸡爪(机器人)、技爪(战士)、急爪(猎人)、祭爪(观者)",
+  "version": "1.0.0",
+  "sts_version": "12-22-2020",
+  "mts_version": "3.30.0",
+  "dependencies": ["basemod"]
+}

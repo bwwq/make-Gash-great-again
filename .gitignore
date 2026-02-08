@@ -1,0 +1,9 @@
+# 构建产物
+build/
+*.class
+
+# IDE文件
+.idea/
+*.iml
+.vscode/
+*.swp

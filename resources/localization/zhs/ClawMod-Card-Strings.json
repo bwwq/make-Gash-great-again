@@ -1,0 +1,22 @@
+{
+  "clawmod:ChickenClaw": {
+    "NAME": "鸡爪",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 本场战斗中所有 鸡爪 伤害 +!M! 。 NL 可被无限次 强化 。",
+    "EXTENDED_DESCRIPTION": ["回复 ", " 点生命值。 NL 本场战斗中所有 鸡爪 伤害 +!M! 。 NL 可被无限次 强化 。"]
+  },
+  "clawmod:SkillClaw": {
+    "NAME": "技爪",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 本场战斗中所有 技爪 伤害 +!M! 。 NL 可被无限次 强化 。",
+    "EXTENDED_DESCRIPTION": ["造成 !D! 点伤害 ", " 次。 NL 本场战斗中所有 技爪 伤害 +!M! 。 NL 可被无限次 强化 。"]
+  },
+  "clawmod:QuickClaw": {
+    "NAME": "急爪",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 本场战斗中所有 急爪 伤害 +!M! 。 NL 可被无限次 强化 。",
+    "EXTENDED_DESCRIPTION": []
+  },
+  "clawmod:RitualClaw": {
+    "NAME": "祭爪",
+    "DESCRIPTION": "造成 !D! 点伤害。 NL 本场战斗中所有 祭爪 伤害 +!M! 。 NL 可被无限次 强化 。",
+    "EXTENDED_DESCRIPTION": ["造成 !D! 点伤害。 NL 本场战斗中所有 祭爪 伤害 +!M! 。 NL 保留 。每保留一回合，伤害 +", " 。 NL 可被无限次 强化 。"]
+  }
+}
